@@ -17,7 +17,7 @@ dependencies = [
     "tqdm>=4.67.0",
     "rapidfuzz>=3.10.1",
 ]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 
 [project.optional-dependencies]
 model = [
@@ -41,7 +41,7 @@ unsloth = { git = "https://github.com/unslothai/unsloth.git" }
 constraint-dependencies = [
     "anyio>=4.14.2",
     "aiohttp>=3.14.3",
-    "pillow>=12.3.0",
+    "pillow>=13.0.0",
     "setuptools>=83.0.0",
     "accelerate>=1.15.0",
     "fsspec>=2026.6.0",
